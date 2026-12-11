@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng & Đặt hàng - GB Coffee</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">☕ GB <span>Coffee</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Trang chủ</a>
+                <a href="menu.html">Thực đơn</a>
+                <a href="about.html">Giới thiệu & Liên hệ</a>
+                <a href="cart.html" class="cart-link active">🛒 Giỏ hàng (<span id="cartCount">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <h1>Giỏ Hàng & Đặt Hàng Trực Tuyến</h1>
+        <p>Kiểm tra lại món đã chọn và hoàn tất thông tin giao hàng</p>
+    </div>
+
+    <main class="section container cart-layout">
+        <!-- Cột trái: Danh sách giỏ hàng -->
+        <div class="cart-box">
+            <div class="cart-header-row">
+                <h2>Danh sách món đã chọn</h2>
+                <button class="btn-text-danger" id="clearCartBtn">Xóa tất cả</button>
+            </div>
+            <div id="cartItemsContainer"></div>
+            <div class="cart-summary" id="cartSummary">
+                <div class="summary-line"><span>Tạm tính:</span><strong id="subTotal">0đ</strong></div>
+                <div class="summary-line"><span>Phí giao hàng:</span><strong id="shippingFee">0đ</strong></div>
+                <div class="summary-line total"><span>Tổng thanh toán:</span><strong id="grandTotal">0đ</strong></div>
+            </div>
+        </div>
+
+        <!-- Cột phải: Biểu mẫu đặt hàng -->
+        <div class="checkout-box">
+            <h2>Thông tin đặt hàng</h2>
+            <form id="orderForm" class="styled-form">
+                <label for="cusName">Họ và tên người nhận *</label>
+                <input type="text" id="cusName" required placeholder="Nhập họ tên của bạn...">
+
+                <label for="cusPhone">Số điện thoại liên hệ *</label>
+                <input type="tel" id="cusPhone" required placeholder="Ví dụ: 0375417509">
+
+                <label for="cusAddress">Địa chỉ giao hàng *</label>
+                <textarea id="cusAddress" rows="3" required
+                    placeholder="Số nhà, tên đường, phường/xã, quận/huyện..."></textarea>
+
+                <label for="payMethod">Phương thức thanh toán</label>
+                <select id="payMethod">
+                    <option value="COD">Thanh toán tiền mặt khi nhận hàng (COD)</option>
+                    <option value="Banking">Chuyển khoản ngân hàng / Quét mã QR</option>
+                    <option value="Momo">Ví điện tử MoMo</option>
+                </select>
+
+                <label for="cusNote">Ghi chú đơn hàng (Tùy chọn)</label>
+                <input type="text" id="cusNote" placeholder="Ví dụ: Ít đường, nhiều đá, giao giờ hành chính...">
+
+                <button type="submit" class="btn btn-primary btn-block">✅ Xác nhận Đặt hàng</button>
+            </form>
+            <div id="orderSuccessBox" class="success-alert" style="display:none;"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>☕ GB Coffee & Bakery</h3>
+                <p>Không gian thưởng thức cà phê hiện đại, giao hàng tận nơi nhanh chóng.</p>
+            </div>
+            <div>
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn</a></li>
+                    <li><a href="cart.html">Giỏ hàng</a></li>
+                    <li><a href="about.html">Giới thiệu & Liên hệ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Thông tin thực hiện</h4>
+                <p>Sinh viên: <strong>Võ Đặng Gia Bảo</strong></p>
+                <p>MSSV: <strong>241A010008</strong> - Lớp: <strong>261INT440710</strong></p>
+                <p>Điện thoại: 0375417509</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 GB Coffee - Đồ án môn Lập trình Web.</div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

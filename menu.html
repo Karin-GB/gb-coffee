@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực đơn - GB Coffee & Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">☕ GB <span>Coffee</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Trang chủ</a>
+                <a href="menu.html" class="active">Thực đơn</a>
+                <a href="about.html">Giới thiệu & Liên hệ</a>
+                <a href="cart.html" class="cart-link">🛒 Giỏ hàng (<span id="cartCount">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <h1>Thực Đơn GB Coffee</h1>
+        <p>Tìm kiếm, lọc theo danh mục và khoảng giá phù hợp với sở thích của bạn</p>
+    </div>
+
+    <main class="section container">
+        <!-- Thanh công cụ Tìm kiếm & Lọc -->
+        <div class="filter-bar">
+            <div class="category-tabs" id="categoryTabs">
+                <button class="tab-btn active" data-cat="Tất cả">Tất cả</button>
+                <button class="tab-btn" data-cat="Cà phê">Cà phê</button>
+                <button class="tab-btn" data-cat="Trà">Trà</button>
+                <button class="tab-btn" data-cat="Đá xay">Đá xay</button>
+                <button class="tab-btn" data-cat="Bánh ngọt">Bánh ngọt</button>
+            </div>
+
+            <div class="search-price-group">
+                <input type="text" id="searchInput" placeholder="🔍 Tìm tên đồ uống, bánh ngọt...">
+                <select id="priceFilter">
+                    <option value="all">Tất cả mức giá</option>
+                    <option value="under35">Dưới 35.000đ</option>
+                    <option value="35to50">Từ 35.000đ - 50.000đ</option>
+                    <option value="above50">Trên 50.000đ</option>
+                </select>
+            </div>
+        </div>
+
+        <p class="result-count" id="resultCount">Đang hiển thị 12 sản phẩm</p>
+        <div class="product-grid" id="menuProducts"></div>
+    </main>
+
+    <!-- Modal Chi tiết sản phẩm -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>☕ GB Coffee & Bakery</h3>
+                <p>Không gian thưởng thức cà phê hiện đại, giao hàng tận nơi nhanh chóng.</p>
+            </div>
+            <div>
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn</a></li>
+                    <li><a href="cart.html">Giỏ hàng</a></li>
+                    <li><a href="about.html">Giới thiệu & Liên hệ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Thông tin thực hiện</h4>
+                <p>Sinh viên: <strong>Võ Đặng Gia Bảo</strong></p>
+                <p>MSSV: <strong>241A010008</strong> - Lớp: <strong>261INT440710</strong></p>
+                <p>Điện thoại: 0375417509</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 GB Coffee - Đồ án môn Lập trình Web.</div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

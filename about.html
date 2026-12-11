@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu & Liên hệ - GB Coffee</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">☕ GB <span>Coffee</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Trang chủ</a>
+                <a href="menu.html">Thực đơn</a>
+                <a href="about.html" class="active">Giới thiệu & Liên hệ</a>
+                <a href="cart.html" class="cart-link">🛒 Giỏ hàng (<span id="cartCount">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <h1>Giới Thiệu & Liên Hệ</h1>
+        <p>Câu chuyện thương hiệu GB Coffee & Kênh tiếp nhận phản hồi khách hàng</p>
+    </div>
+
+    <main class="section container">
+        <div class="about-grid">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80"
+                alt="Không gian quán GB Coffee" class="about-img">
+            <div class="about-text">
+                <h2>Câu Chuyện Về GB Coffee & Bakery</h2>
+                <p>Được thành lập với niềm đam mê mang đến những tách cà phê Việt Nam nguyên bản kết hợp phong cách phục
+                    vụ hiện đại, <strong>GB Coffee</strong> luôn tuyển chọn những hạt cà phê chín mọng từ vùng cao
+                    nguyên Lâm Đồng và Đắk Lắk.</p>
+                <p>Không chỉ dừng lại ở cà phê truyền thống, chúng tôi còn phát triển dòng trà trái cây nhiệt đới, đá
+                    xay mát lạnh cùng các loại bánh ngọt nướng mới mỗi sáng để phục vụ trọn vẹn nhu cầu học tập, làm
+                    việc và thư giãn của khách hàng.</p>
+                <div class="info-badges">
+                    <div><strong>100%</strong><span>Hạt rang mộc</span></div>
+                    <div><strong>30 Phút</strong><span>Giao hàng nội thành</span></div>
+                    <div><strong>4 Nhóm</strong><span>Thực đơn đa dạng</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <div class="contact-info-card">
+                <h2>Thông Tin Cửa Hàng</h2>
+                <p><strong>📍 Địa chỉ:</strong> 618 Âu Cơ, Phường Phú Trung, Quận Tân Phú, TP.HCM</p>
+                <p><strong>📞 Hotline đặt bàn:</strong> 0375417509</p>
+                <p><strong>✉️ Email:</strong> giabaovodang4@gmail.com</p>
+                <p><strong>⏰ Giờ mở cửa:</strong> 07:00 – 22:30 (Tất cả các ngày trong tuần)</p>
+                <hr style="margin: 16px 0; border-color: #e5e7eb;">
+                <p><strong>👨‍💻 Sinh viên thực hiện đề tài:</strong> Võ Đặng Gia Bảo (MSSV: 241A010008)</p>
+            </div>
+
+            <div class="contact-form-card">
+                <h2>Gửi Lời Nhắn / Liên Hệ</h2>
+                <form id="contactForm" class="styled-form">
+                    <label for="ctName">Họ và tên *</label>
+                    <input type="text" id="ctName" required placeholder="Nhập họ tên của bạn...">
+
+                    <label for="ctEmail">Email hoặc Số điện thoại *</label>
+                    <input type="text" id="ctEmail" required placeholder="Nhập email hoặc số điện thoại...">
+
+                    <label for="ctSubject">Chủ đề liên hệ</label>
+                    <select id="ctSubject">
+                        <option value="Góp ý chất lượng đồ uống">Góp ý chất lượng đồ uống</option>
+                        <option value="Đặt tiệc / Đặt số lượng lớn">Đặt tiệc / Đặt số lượng lớn</option>
+                        <option value="Hợp tác / Tuyển dụng">Hợp tác / Tuyển dụng</option>
+                    </select>
+
+                    <label for="ctMessage">Nội dung lời nhắn *</label>
+                    <textarea id="ctMessage" rows="4" required
+                        placeholder="Nhập nội dung bạn muốn gửi tới GB Coffee..."></textarea>
+
+                    <button type="submit" class="btn btn-primary btn-block">📨 Gửi liên hệ</button>
+                </form>
+                <div id="contactSuccessBox" class="success-alert" style="display:none;"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>☕ GB Coffee & Bakery</h3>
+                <p>Không gian thưởng thức cà phê hiện đại, giao hàng tận nơi nhanh chóng.</p>
+            </div>
+            <div>
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn</a></li>
+                    <li><a href="cart.html">Giỏ hàng</a></li>
+                    <li><a href="about.html">Giới thiệu & Liên hệ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Thông tin thực hiện</h4>
+                <p>Sinh viên: <strong>Võ Đặng Gia Bảo</strong></p>
+                <p>MSSV: <strong>241A010008</strong> - Lớp: <strong>261INT440710</strong></p>
+                <p>Điện thoại: 0375417509</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 GB Coffee - Đồ án môn Lập trình Web.</div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

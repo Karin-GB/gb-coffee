@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GB Coffee & Bakery - Trang chủ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">☕ GB <span>Coffee</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Trang chủ</a>
+                <a href="menu.html">Thực đơn</a>
+                <a href="about.html">Giới thiệu & Liên hệ</a>
+                <a href="cart.html" class="cart-link">🛒 Giỏ hàng (<span id="cartCount">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">Hương vị nguyên bản mỗi ngày</span>
+            <h1>Đánh Thức Giác Quan Với Tách Cà Phê Thượng Hạng</h1>
+            <p>Khám phá thực đơn đa dạng từ Cà phê rang xay, Trà trái cây thanh mát, Đá xay béo mịn đến Bánh ngọt thủ
+                công tươi mới.</p>
+            <div class="hero-btns">
+                <a href="menu.html" class="btn btn-primary">Khám phá Thực đơn</a>
+                <a href="about.html" class="btn btn-outline">Về chúng tôi</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <div class="section-header">
+            <h2>Danh Mục Phục Vụ</h2>
+            <p>Lựa chọn hương vị yêu thích của bạn theo từng nhóm thức uống đặc trưng</p>
+        </div>
+        <div class="category-grid">
+            <a href="menu.html?cat=Cà phê" class="cat-card">
+                <div class="cat-icon">☕</div>
+                <h3>Cà phê</h3>
+                <p>Đậm đà hạt Robusta & Arabica rang mộc</p>
+            </a>
+            <a href="menu.html?cat=Trà" class="cat-card">
+                <div class="cat-icon">🍵</div>
+                <h3>Trà</h3>
+                <p>Trà Ô Long, trà đào cam sả thanh nhiệt</p>
+            </a>
+            <a href="menu.html?cat=Đá xay" class="cat-card">
+                <div class="cat-icon">🥤</div>
+                <h3>Đá xay</h3>
+                <p>Mát lạnh, hòa quyện kem tươi béo ngậy</p>
+            </a>
+            <a href="menu.html?cat=Bánh ngọt" class="cat-card">
+                <div class="cat-icon">🍰</div>
+                <h3>Bánh ngọt</h3>
+                <p>Bánh nướng thủ công dùng kèm trà & cà phê</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Món Nổi Bật Trong Tuần</h2>
+                <p>Những thức uống được khách hàng yêu thích và đặt nhiều nhất tại GB Coffee</p>
+            </div>
+            <div class="product-grid" id="featuredProducts"></div>
+            <div class="center-btn">
+                <a href="menu.html" class="btn btn-primary">Xem toàn bộ Thực đơn →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Chi tiết sản phẩm -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>☕ GB Coffee & Bakery</h3>
+                <p>Không gian thưởng thức cà phê hiện đại, giao hàng tận nơi nhanh chóng.</p>
+            </div>
+            <div>
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn</a></li>
+                    <li><a href="cart.html">Giỏ hàng</a></li>
+                    <li><a href="about.html">Giới thiệu & Liên hệ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Thông tin thực hiện</h4>
+                <p>Sinh viên: <strong>Võ Đặng Gia Bảo</strong></p>
+                <p>MSSV: <strong>241A010008</strong> - Lớp: <strong>261INT440710</strong></p>
+                <p>Điện thoại: 0375417509</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 GB Coffee - Đồ án môn Lập trình Web.</div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
